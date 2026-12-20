@@ -5,7 +5,7 @@ This tool injects a dvar-based mod menu into a clean Call of Duty: World at War 
 ## Files in this folder
 
 - `build_menu.py` — the builder and menu extractor.
-- `clean_savegame.svg` — the clean Xbox 360 save package used as the base for every injected menu.
+- `clean_savegame.svg` — (You need your own) the clean Xbox 360 save package used as the base for every injected menu.
 - `mod_menu.cfg` — the menu configuration the builder injects.
 
 The builder does not change `clean_savegame.svg` or `mod_menu.cfg`. It writes the new save as `modded_savegame.svg`.
